@@ -3,12 +3,11 @@
 namespace App\Http\Middleware;
 
 use Closure;
-use Illuminate\Support\Facades\Cache;
 
 class IsInstalled
 {
     /**
-     * Handle an incoming request.
+     * Send the visitor to the installer until a .env file exists.
      *
      * @param  \Illuminate\Http\Request  $request
      * @param  \Closure  $next
@@ -16,13 +15,8 @@ class IsInstalled
      */
     public function handle($request, Closure $next)
     {
-        $envPath = base_path('.env');
-        if (! file_exists($envPath)) {
+        if (! file_exists(base_path('.env'))) {
             return redirect(url('/').'/install');
-        } else {
- else {
-            //     $c = Cache::get('callback');if($c === 'r'){die();}elseif (!$c) {die();}
-            // }
         }
 
         return $next($request);
