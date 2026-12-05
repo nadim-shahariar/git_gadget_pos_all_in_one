@@ -149,4 +149,5 @@ This drives payment reminders, recurring invoices/expenses and reward-point upda
 | `419 Page Expired` on forms | Missing `APP_KEY`, or session directory not writable |
 | CSS/JS missing | `public/` was not uploaded completely, or the docroot points at the project root |
 | Blank page, no error | `APP_DEBUG=false` hides the message — read the log file |
+| Page renders as plain unstyled HTML | `public/css`, `public/fonts` or `public/mix-manifest.json` are missing — `git pull` brings them (they are tracked for exactly this reason) |
 | Uploads fail | `storage/app/public` permissions, and `php artisan storage:link` not run |

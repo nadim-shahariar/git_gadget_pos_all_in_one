@@ -17,12 +17,9 @@ npm-debug.log
 /public/uploads/invoice_logos
 /public/uploads/git_gadget_pos_all_in_one
 /public/uploads/temp
-/public/css/
-/public/fonts/
-/public/images/
+## NOTE: public/css, public/fonts, public/images, public/js/{skins,icons},
+## public/mix-manifest.json and public/docs are tracked on purpose. This repo
+## has no npm build toolchain, so a fresh clone cannot regenerate them and the
+## UI renders unstyled without them (see DEPLOYMENT.md).
 /public/modules/
-/public/mix-manifest.json
 .scribe
-/public/docs
-/public/js/skins/
-/public/js/icons/
