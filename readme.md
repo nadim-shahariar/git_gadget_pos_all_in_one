@@ -30,6 +30,10 @@ restaurants, wholesalers and service businesses.
 - MySQL 5.7+ / MariaDB 10.3+ (SQLite works for a quick evaluation)
 - A web server pointed at the `public/` directory (Apache, Nginx, Laravel Herd or `php artisan serve`)
 
+> **Pin PHP to 8.2.** The Laravel 9 + Carbon 2 stack underneath is not PHP 8.4 clean — 8.4 raises
+> deprecation notices in vendor code, and with `APP_DEBUG=true` those get printed at the top of every
+> page. PHP 8.2 is the version this codebase is tested on.
+
 ## Installation
 
 ### Guided installer
