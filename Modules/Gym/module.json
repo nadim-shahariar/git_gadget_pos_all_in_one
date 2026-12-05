@@ -1,0 +1,14 @@
+{
+    "name": "Gym",
+    "alias": "gym",
+    "description": "Gym plans, members and memberships",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Gym\\Providers\\GymServiceProvider",
+        "Modules\\Gym\\Providers\\RouteServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
