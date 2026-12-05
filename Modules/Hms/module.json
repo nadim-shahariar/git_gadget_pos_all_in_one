@@ -1,0 +1,1 @@
+{"name":"Hms","alias":"hms","description":"Rooms, bookings and check-in/out","keywords":[],"priority":0,"providers":["Modules\\Hms\\Providers\\HmsServiceProvider","Modules\\Hms\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}

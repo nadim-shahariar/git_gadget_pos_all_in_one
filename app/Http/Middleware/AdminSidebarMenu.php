@@ -864,6 +864,16 @@ class AdminSidebarMenu
                 $menu->url(url('/inbox'), 'Inbox', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 13h4l2 3h4l2 -3h4" /><path d="M4 13v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-5" /><path d="M4 13l3 -8h10l3 8" /></svg>', 'active' => request()->segment(1) == 'inbox'])->order(88);
             }
 
+            //Essentials module (Modules/Essentials)
+            if (\Nwidart\Modules\Facades\Module::has('Essentials') && \Nwidart\Modules\Facades\Module::isEnabled('Essentials')) {
+                $menu->url(url('/hr'), 'HR', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><circle cx="9" cy="7" r="3" /><path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /><path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /></svg>', 'active' => request()->segment(1) == 'hr'])->order(89);
+            }
+
+            //Hms module (Modules/Hms)
+            if (\Nwidart\Modules\Facades\Module::has('Hms') && \Nwidart\Modules\Facades\Module::isEnabled('Hms')) {
+                $menu->url(url('/hms'), 'Hotel', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14" /><path d="M3 17h18" /><path d="M9 21v-4" /><path d="M15 21v-4" /></svg>', 'active' => request()->segment(1) == 'hms'])->order(90);
+            }
+
             //Kitchen menu
             if (in_array('kitchen', $enabled_modules)) {
                 $menu->url(action([\App\Http\Controllers\Restaurant\KitchenController::class, 'index']), __('restaurant.kitchen'), ['icon' => '<svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-flame"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z" /></svg>', 'active' => request()->segment(1) == 'modules' && request()->segment(2) == 'kitchen'])->order(70);

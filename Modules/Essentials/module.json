@@ -1,0 +1,1 @@
+{"name":"Essentials","alias":"essentials","description":"Employees, attendance and leave","keywords":[],"priority":0,"providers":["Modules\\Essentials\\Providers\\EssentialsServiceProvider","Modules\\Essentials\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}
