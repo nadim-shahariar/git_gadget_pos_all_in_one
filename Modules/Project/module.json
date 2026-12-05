@@ -1,0 +1,9 @@
+{
+    "name": "Project",
+    "alias": "project",
+    "description": "Projects, tasks and progress",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Project\\Providers\\ProjectServiceProvider", "Modules\\Project\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}

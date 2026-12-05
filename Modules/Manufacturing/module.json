@@ -1,0 +1,9 @@
+{
+    "name": "Manufacturing",
+    "alias": "manufacturing",
+    "description": "Recipes, ingredients and production orders",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Manufacturing\\Providers\\ManufacturingServiceProvider", "Modules\\Manufacturing\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}

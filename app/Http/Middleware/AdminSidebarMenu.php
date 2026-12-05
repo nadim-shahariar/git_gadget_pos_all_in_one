@@ -794,6 +794,21 @@ class AdminSidebarMenu
                 $menu->url(url('/crm'), 'CRM', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></svg>', 'active' => request()->segment(1) == 'crm'])->order(74);
             }
 
+            //Project module (Modules/Project)
+            if (\Nwidart\Modules\Facades\Module::has('Project') && \Nwidart\Modules\Facades\Module::isEnabled('Project')) {
+                $menu->url(url('/projects'), 'Projects', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7h6l2 3h10v9a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2" /></svg>', 'active' => request()->segment(1) == 'projects'])->order(75);
+            }
+
+            //Manufacturing module (Modules/Manufacturing)
+            if (\Nwidart\Modules\Facades\Module::has('Manufacturing') && \Nwidart\Modules\Facades\Module::isEnabled('Manufacturing')) {
+                $menu->url(url('/manufacturing'), 'Manufacturing', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21v-12h4v-4h4v4h4v-4h4v4h2v12z" /></svg>', 'active' => request()->segment(1) == 'manufacturing'])->order(76);
+            }
+
+            //AssetManagement module (Modules/AssetManagement)
+            if (\Nwidart\Modules\Facades\Module::has('AssetManagement') && \Nwidart\Modules\Facades\Module::isEnabled('AssetManagement')) {
+                $menu->url(url('/assets'), 'Assets', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7v-3h8v3" /></svg>', 'active' => request()->segment(1) == 'assets'])->order(77);
+            }
+
             //Kitchen menu
             if (in_array('kitchen', $enabled_modules)) {
                 $menu->url(action([\App\Http\Controllers\Restaurant\KitchenController::class, 'index']), __('restaurant.kitchen'), ['icon' => '<svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-flame"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z" /></svg>', 'active' => request()->segment(1) == 'modules' && request()->segment(2) == 'kitchen'])->order(70);

@@ -1,0 +1,9 @@
+{
+    "name": "AssetManagement",
+    "alias": "asset-management",
+    "description": "Assets, purchase value and status",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\AssetManagement\\Providers\\AssetManagementServiceProvider", "Modules\\AssetManagement\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}
