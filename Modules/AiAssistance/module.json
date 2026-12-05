@@ -1,0 +1,9 @@
+{
+    "name": "AiAssistance",
+    "alias": "aiassistance",
+    "description": "AI drafted product copy and summaries",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\AiAssistance\\Providers\\AiAssistanceServiceProvider", "Modules\\AiAssistance\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}

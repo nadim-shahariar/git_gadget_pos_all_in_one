@@ -1,0 +1,9 @@
+{
+    "name": "CustomDashboard",
+    "alias": "customdashboard",
+    "description": "Dashboard widgets you can turn on and off",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\CustomDashboard\\Providers\\CustomDashboardServiceProvider", "Modules\\CustomDashboard\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}

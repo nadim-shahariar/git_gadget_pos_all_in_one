@@ -1,0 +1,9 @@
+{
+    "name": "ProductCatalogue",
+    "alias": "productcatalogue",
+    "description": "Shareable public product catalogue links",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\ProductCatalogue\\Providers\\ProductCatalogueServiceProvider", "Modules\\ProductCatalogue\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}
