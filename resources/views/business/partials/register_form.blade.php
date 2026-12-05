@@ -17,6 +17,15 @@
     </div>
 </div>
         
+@if(!empty($business_categories))
+<div class="col-md-12">
+    <div class="form-group">
+        {!! Form::label('category_id', 'Business Category:*') !!}
+        {!! Form::select('category_id', $business_categories, null, ['class' => 'form-control select2_register', 'placeholder' => '-- Select your shop / business type --', 'required']); !!}
+        <p class="help-block">Pick the type of shop or business you are registering. It decides the starter catalogue and the default screens.</p>
+    </div>
+</div>
+@endif
 <div class="col-md-6">
     <div class="form-group">
     {!! Form::label('start_date', __('business.start_date') . ':') !!}

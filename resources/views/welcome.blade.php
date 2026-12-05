@@ -11,6 +11,10 @@
         {{ env('APP_TITLE', '') }}
     </p>
 </div>
+    <div class="tw-mt-8 tw-flex tw-flex-wrap tw-gap-3 tw-justify-center">
+        <a href="{{ url('/demo') }}" class="btn btn-default btn-lg">Explore the live demo</a>
+        <a href="{{ url('/business/register') }}" class="btn btn-primary btn-lg">Register your business</a>
+    </div>
 
 @endsection
             

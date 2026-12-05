@@ -211,6 +211,13 @@
                                         class="tw-text-sm tw-font-medium tw-bg-gradient-to-r tw-from-indigo-500 tw-to-blue-500 tw-inline-block tw-text-transparent tw-bg-clip-text hover:tw-text-[#467BF5] hover:tw-underline">{{ __('business.register_now') }}</span></a>
                             @endif
                         @endif
+
+                        @if (config('demo.enabled'))
+                            <a href="{{ url('/demo') }}"
+                                class="tw-text-sm tw-font-medium tw-text-gray-500 hover:tw-text-gray-500 tw-mt-2">or
+                                <span
+                                    class="tw-text-sm tw-font-medium tw-bg-gradient-to-r tw-from-emerald-500 tw-to-teal-500 tw-inline-block tw-text-transparent tw-bg-clip-text hover:tw-underline">explore a live demo shop</span></a>
+                        @endif
                     </div>
                 </div>
             </div>

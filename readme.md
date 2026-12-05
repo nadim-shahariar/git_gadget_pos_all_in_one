@@ -78,6 +78,18 @@ routes/             web.php, api.php and the installer routes
 Manufacturing, Repair, WooCommerce, Gym, HMS and more). The base repository ships **without** those
 modules — each one is installed into `Modules/<Name>` and registered in that file.
 
+## Demo mode
+
+`/demo` lists every business category (78 shop types — mobile shop, barbershop, tailor, gym,
+restaurant, pharmacy, …). Clicking one builds a ready shop with a starter catalogue, customers and
+stock, then logs you in as its owner, so a prospect can click through the whole app without signing
+up. Shops are created once and reused.
+
+- Categories live in `business_categories` and are seeded by `BusinessCategorySeeder`
+- Starter catalogues are defined per category in `config/demo.php`
+- Set `DEMO_MODE=false` in `.env` to disable the demo pages on a real installation
+- Registration now requires picking a business category
+
 ## Branding
 
 The application name is read from `APP_NAME` (see `config/app.php`), the author/vendor block lives in

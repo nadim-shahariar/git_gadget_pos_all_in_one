@@ -15,6 +15,7 @@ use App\Http\Controllers\CombinedPurchaseReturnController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\CustomerGroupController;
 use App\Http\Controllers\DashboardConfiguratorController;
+use App\Http\Controllers\DemoController;
 use App\Http\Controllers\DiscountController;
 use App\Http\Controllers\DocumentAndNoteController;
 use App\Http\Controllers\ExpenseCategoryController;
@@ -78,6 +79,10 @@ Route::middleware(['setData'])->group(function () {
     Route::get('/', function () {
         return view('welcome');
     });
+
+    Route::get('/demo', [DemoController::class, 'index'])->name('demo.index');
+    Route::get('/demo/{slug}', [DemoController::class, 'enter'])
+        ->middleware('throttle:30,1')->name('demo.enter');
 
     Auth::routes();
 
