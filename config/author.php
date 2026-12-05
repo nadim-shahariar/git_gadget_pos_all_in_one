@@ -13,9 +13,9 @@ return [
     |
     */
 
-    'vendor' => 'Ultimate Fosters',
-    'vendor_url' => 'http://ultimatefosters.com',
-    'email' => 'thewebfosters@gmail.com',
+    'vendor' => 'git_gadget',
+    'vendor_url' => 'https://github.com/nadim-shahariar/git_gadget_pos_all_in_one',
+    'email' => 'ndmshahariar@gmail.com',
     'app_version' => '6.11',
     'lic1' => 'aHR0cHM6Ly9sLnVsdGltYXRlZm9zdGVycy5jb20vYXBpL3R5cGVfMQ==',
     'pid' => 1,

@@ -167,7 +167,7 @@
                         <td>
                             <strong>{{$mod->dn}}</strong> <br/>
                             <button onclick="window.open('{{$mod->u}}', '_blank')" 
-                            class="tw-dw-btn tw-dw-btn-xs tw-dw-btn-outline tw-dw-btn-accent"><i class="fas fa-money-bill"></i> Buy</button>
+                            class="tw-dw-btn tw-dw-btn-xs tw-dw-btn-outline tw-dw-btn-accent"><i class="fas fa-circle-info"></i> Info</button>
                         </td>
                         <td>
                             {{$mod->d}}

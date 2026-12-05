@@ -1,9 +1,12 @@
 {
-    "name": "laravel/laravel",
-    "description": "The Laravel Framework.",
+    "name": "gitgadget/pos-all-in-one",
+    "description": "git_gadget Pos All in One - point of sale, inventory, accounting and business management.",
     "keywords": [
-        "framework",
-        "laravel"
+        "pos",
+        "inventory",
+        "accounting",
+        "laravel",
+        "git_gadget"
     ],
     "license": "MIT",
     "type": "project",
