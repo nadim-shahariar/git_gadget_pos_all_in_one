@@ -81,6 +81,29 @@ On cPanel the owner must usually be your account user, not `nobody`. If uploads 
 
 ## 6. Install and migrate
 
+### PHP on the command line is not the same PHP as the website
+
+cPanel usually runs the site on the version selected in MultiPHP, while `php` in SSH is a
+*different, newer* binary. Run `php -v` and compare it with the `x-powered-by` header of your site.
+If the CLI is 8.4 while the site is 8.2, Composer will refuse the lock file:
+
+```
+Your lock file does not contain a compatible set of packages
+```
+
+Point the shell at the same PHP the site uses before running Composer:
+
+```bash
+ls /opt/cpanel/ea-php8*/root/usr/bin/php        # find the 8.2 binary
+export PATH=/opt/cpanel/ea-php82/root/usr/bin:$PATH
+hash -r
+php -v                                          # must print 8.2.x
+composer install --no-dev --optimize-autoloader
+```
+
+Fallback if the 8.2 binary cannot be found: `composer install --no-dev --optimize-autoloader
+--ignore-platform-reqs` (the locked packages still install; the site keeps running on 8.2 anyway).
+
 With SSH:
 
 ```bash
