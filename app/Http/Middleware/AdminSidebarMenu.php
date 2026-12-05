@@ -839,6 +839,16 @@ class AdminSidebarMenu
                 $menu->url(url('/widgets'), 'My dashboard', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></svg>', 'active' => request()->segment(1) == 'widgets'])->order(83);
             }
 
+            //Cms module (Modules/Cms)
+            if (\Nwidart\Modules\Facades\Module::has('Cms') && \Nwidart\Modules\Facades\Module::isEnabled('Cms')) {
+                $menu->url(url('/cms'), 'Pages', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" /><path d="M9 13h6" /><path d="M9 17h4" /></svg>', 'active' => request()->segment(1) == 'cms'])->order(84);
+            }
+
+            //Ecommerce module (Modules/Ecommerce)
+            if (\Nwidart\Modules\Facades\Module::has('Ecommerce') && \Nwidart\Modules\Facades\Module::isEnabled('Ecommerce')) {
+                $menu->url(url('/ecommerce'), 'Online orders', ['icon' => '<svg xmlns="http://www.w3.org/2000/svg" class="tw-size-5 tw-shrink-0" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M14 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.8h7.6a2 2 0 0 0 2 -1.6l1.4 -6.4h-14" /></svg>', 'active' => request()->segment(1) == 'ecommerce'])->order(85);
+            }
+
             //Kitchen menu
             if (in_array('kitchen', $enabled_modules)) {
                 $menu->url(action([\App\Http\Controllers\Restaurant\KitchenController::class, 'index']), __('restaurant.kitchen'), ['icon' => '<svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-flame"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z" /></svg>', 'active' => request()->segment(1) == 'modules' && request()->segment(2) == 'kitchen'])->order(70);

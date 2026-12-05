@@ -1,0 +1,1 @@
+{"name":"Ecommerce","alias":"ecommerce","description":"Storefront and online orders","keywords":[],"priority":0,"providers":["Modules\\Ecommerce\\Providers\\EcommerceServiceProvider","Modules\\Ecommerce\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}

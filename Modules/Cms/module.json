@@ -1,0 +1,1 @@
+{"name":"Cms","alias":"cms","description":"Pages with a public URL","keywords":[],"priority":0,"providers":["Modules\\Cms\\Providers\\CmsServiceProvider","Modules\\Cms\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}
