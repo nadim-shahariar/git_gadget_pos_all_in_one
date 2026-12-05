@@ -82,8 +82,8 @@ modules — each one is installed into `Modules/<Name>` and registered in that f
 
 `/demo` lists every business category (78 shop types — mobile shop, barbershop, tailor, gym,
 restaurant, pharmacy, …). Clicking one builds a ready shop with a starter catalogue, customers and
-stock, then logs you in as its owner, so a prospect can click through the whole app without signing
-up. Shops are created once and reused.
+stock, purchases, sales and payments, then logs you in as its owner, so a prospect can click through
+the whole app (POS, invoices, reports) without signing up. Shops are created once and reused.
 
 - Categories live in `business_categories` and are seeded by `BusinessCategorySeeder`
 - Starter catalogues are defined per category in `config/demo.php`

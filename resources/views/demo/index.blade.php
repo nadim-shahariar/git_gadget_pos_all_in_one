@@ -10,11 +10,11 @@
 </style>
 
 <div class="container" style="padding: 28px 15px 60px;">
-    <div class="text-center">
-        <h2 style="margin-bottom:6px;">git_gadget Pos All in One — Live Demo</h2>
-        <p class="text-muted">
-            Pick any business type. We build a ready shop with products, customers and stock,
-            then log you straight in — no signup needed.
+    <div class="text-center" style="background:#fff;border-radius:12px;padding:22px;margin-bottom:8px;">
+        <h2 style="margin:0 0 6px;color:#111827;">git_gadget Pos All in One — Live Demo</h2>
+        <p style="margin:0;color:#4b5563;">
+            Pick any business type. We build a ready shop with products, customers, purchases and
+            sales, then log you straight in — no signup needed.
         </p>
     </div>
 

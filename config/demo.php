@@ -17,6 +17,9 @@ return [
 
     'password' => 'demo1234',
 
+    'sales_count' => 18,
+    'purchase_count' => 4,
+
     'currency_id' => 2, // USD
     'time_zone' => 'Asia/Dhaka',
 
