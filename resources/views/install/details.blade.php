@@ -57,19 +57,19 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="gitgadget_purchase_code">git_gadget Purchase Code:*</label>
-                        <input type="password" name="GITGADGET_PURCHASE_CODE" required class="form-control" id="gitgadget_purchase_code">
+                        <input type="password" name="GITGADGET_PURCHASE_CODE" required class="form-control" id="gitgadget_purchase_code" value="{{ config('author.licence_code') }}">
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="gitgadget_username">git_gadget Username:*</label>
-                        <input type="text" name="GITGADGET_USERNAME" required class="form-control" id="gitgadget_username">
+                        <input type="text" name="GITGADGET_USERNAME" required class="form-control" id="gitgadget_username" value="Nadim_shahariar">
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="form-group">
                         <label for="gitgadget_email">Your Email:</label>
-                        <input type="email" name="GITGADGET_EMAIL" class="form-control" id="gitgadget_email" placeholder="optional">
+                        <input type="email" name="GITGADGET_EMAIL" class="form-control" id="gitgadget_email" value="kmnadimshahariar@gmail.com">
                         <p class="help-block">For Newsletter & support</p>
                     </div>
                 </div>

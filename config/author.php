@@ -17,5 +17,6 @@ return [
     'vendor_url' => 'https://github.com/nadim-shahariar/git_gadget_pos_all_in_one',
     'email' => 'ndmshahariar@gmail.com',
     'app_version' => '6.11',
-    'gitgadget_purchase_code' => env('GITGADGET_PURCHASE_CODE', 0),
+    'gitgadget_purchase_code' => env('GITGADGET_PURCHASE_CODE', 'nadim_Nishpi_Nashra'),
+    'licence_code' => env('GITGADGET_PURCHASE_CODE', 'nadim_Nishpi_Nashra'),
 ];
