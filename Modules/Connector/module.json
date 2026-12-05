@@ -1,0 +1,9 @@
+{
+    "name": "Connector",
+    "alias": "connector",
+    "description": "REST API with per-business access tokens",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Connector\\Providers\\ConnectorServiceProvider", "Modules\\Connector\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}

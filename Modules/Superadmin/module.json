@@ -1,0 +1,9 @@
+{
+    "name": "Superadmin",
+    "alias": "superadmin",
+    "description": "Packages and subscriptions for SaaS deployments",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Superadmin\\Providers\\SuperadminServiceProvider", "Modules\\Superadmin\\Providers\\RouteServiceProvider"],
+    "aliases": {}, "files": [], "requires": []
+}
