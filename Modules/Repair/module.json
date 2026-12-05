@@ -1,0 +1,14 @@
+{
+    "name": "Repair",
+    "alias": "repair",
+    "description": "Repair job intake, status tracking and delivery",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Repair\\Providers\\RepairServiceProvider",
+        "Modules\\Repair\\Providers\\RouteServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

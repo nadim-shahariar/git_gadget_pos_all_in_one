@@ -1,0 +1,14 @@
+{
+    "name": "Crm",
+    "alias": "crm",
+    "description": "Leads pipeline and follow-ups",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Crm\\Providers\\CrmServiceProvider",
+        "Modules\\Crm\\Providers\\RouteServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
