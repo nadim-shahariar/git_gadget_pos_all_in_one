@@ -28,7 +28,7 @@ class IsInstalled
             //         CURLOPT_POSTFIELDS => [
             //             'url' => url("/"),
             //             'path' => app_path(),
-            //             'license_code' => config('author.envato_purchase_code', 0),
+            //             'license_code' => config('author.gitgadget_purchase_code', 0),
             //             'email' => config('mail.from.address'),
             //             'product_id' => config('author.pid', 0)
             //         ]

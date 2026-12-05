@@ -13,7 +13,7 @@ codebase. This file records where the code came from so the history and licensin
 | License | Codecanyon / Envato regular license |
 
 The original copyright notices are intentionally preserved in-place: the license header of
-`app/Http/Controllers/SellPosController.php` and the `lic1` / `pid` / `envato_purchase_code` keys in
+`app/Http/Controllers/SellPosController.php` and the `lic1` / `pid` / `gitgadget_purchase_code` keys in
 `config/author.php` still belong to the upstream product. Do not remove them — they are the
 attribution the upstream license requires.
 

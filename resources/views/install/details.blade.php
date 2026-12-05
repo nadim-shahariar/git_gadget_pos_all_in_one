@@ -51,25 +51,25 @@
                     </div>
                   </div>
 
-                <h4> License Details <small class="text-danger">Make sure to provide correct information from Envato/codecanyon</small></h4>
+                <h4> License Details <small class="text-danger">Make sure to provide correct information for git_gadget</small></h4>
                 <hr/>
 
                 <div class="col-md-4">
                     <div class="form-group">
-                        <label for="envato_purchase_code">Envato Purchase Code:*</label>
-                        <input type="password" name="ENVATO_PURCHASE_CODE" required class="form-control" id="envato_purchase_code">
+                        <label for="gitgadget_purchase_code">git_gadget Purchase Code:*</label>
+                        <input type="password" name="GITGADGET_PURCHASE_CODE" required class="form-control" id="gitgadget_purchase_code">
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="form-group">
-                        <label for="envato_username">Envato Username:*</label>
-                        <input type="text" name="ENVATO_USERNAME" required class="form-control" id="envato_username">
+                        <label for="gitgadget_username">git_gadget Username:*</label>
+                        <input type="text" name="GITGADGET_USERNAME" required class="form-control" id="gitgadget_username">
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="form-group">
-                        <label for="envato_email">Your Email:</label>
-                        <input type="email" name="ENVATO_EMAIL" class="form-control" id="envato_email" placeholder="optional">
+                        <label for="gitgadget_email">Your Email:</label>
+                        <input type="email" name="GITGADGET_EMAIL" class="form-control" id="gitgadget_email" placeholder="optional">
                         <p class="help-block">For Newsletter & support</p>
                     </div>
                 </div>
@@ -77,7 +77,7 @@
                   @if($activation_key)
                     <div class="col-md-6">
                       <div class="form-group">
-                          <label for="envato_purchase_code">Activation Licence Code:*</label>
+                          <label for="gitgadget_purchase_code">Activation Licence Code:*</label>
                           <input type="password" name="MAC_LICENCE_CODE" required class="form-control" id="activation_licence_code">
                       </div>
                     </div>

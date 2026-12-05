@@ -45,7 +45,7 @@
                             @endif
 
                             @if($intruction_type == 'cc')
-                                <p class="help-block"><a href="https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-#:~:text=Hover%20the%20mouse%20over%20your,as%20PDF%20or%20text%20file)." target="_blank">Where is my License Key?</a></p>
+                                <p class="help-block">Your license code is in your purchase email.</p>
                             @endif
                         </div>
                     </div>
@@ -60,15 +60,15 @@
                             @endif
 
                             @if($intruction_type == 'cc')
-                                <p class="help-block">Enter the username that you use for codecanyon or envato login</p>
+                                <p class="help-block">Enter the username that you use for your git_gadget account</p>
                             @endif
                         </div>
                     </div>
 
                     <div class="col-md-4">
                         <div class="form-group">
-                          <label for="envato_email">Your Email:</label>
-                          <input type="email" name="ENVATO_EMAIL" class="form-control" id="envato_email" placeholder="optional">
+                          <label for="gitgadget_email">Your Email:</label>
+                          <input type="email" name="GITGADGET_EMAIL" class="form-control" id="gitgadget_email" placeholder="optional">
                           <p class="help-block">For Newsletter & support</p>
                         </div>
                     </div>

@@ -39,11 +39,11 @@
                   <b>Mail Configuration</b> - SMTP details (optional)
                 </li>
                 <li>
-                  <b>Envato or Codecanyon Details:</b>
+                  <b>git_gadget Details:</b>
                   <ul>
-                    <li><b>Envato purchase code.</b> (<a href="https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-" target="_blank">Where Is My Purchase Code?</a>)</li>
+                    <li><b>git_gadget purchase code.</b></li>
                     <li>
-                      <b>Envato Username.</b> (Your envato username)
+                      <b>git_gadget Username.</b> (Your git_gadget username)
                     </li>
                   </ul>
                 </li>
