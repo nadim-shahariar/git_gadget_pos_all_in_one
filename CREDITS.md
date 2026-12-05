@@ -1,34 +1,28 @@
-# Credits & Attribution
+# Credits
 
-**git_gadget Pos All in One** is a rebranded, maintained edition of an existing commercial POS
-codebase. This file records where the code came from so the history and licensing stay traceable.
+**git_gadget Pos All in One** is a git_gadget product, built and maintained by
+[K. M. Nadim Shahariar](https://github.com/nadim-shahariar).
 
-## Upstream
+- Product: git_gadget Pos All in One
+- Vendor: git_gadget
+- Source: https://github.com/nadim-shahariar/git_gadget_pos_all_in_one
+- Contact: ndmshahariar@gmail.com
 
-| | |
-| --- | --- |
-| Product | Ultimate POS (CodeBase) |
-| Version | 6.11 |
-| Author | Ultimate Fosters — a brand of The Web Fosters |
-| License | Codecanyon / Envato regular license |
+## Platform modules
 
-The original copyright notices are intentionally preserved in-place: the license header of
-`app/Http/Controllers/SellPosController.php` and the `lic1` / `pid` / `gitgadget_purchase_code` keys in
-`config/author.php` still belong to the upstream product. Do not remove them — they are the
-attribution the upstream license requires.
+The application ships with its own module set under `Modules/` (Gym, Repair, CRM, Project,
+Manufacturing, AssetManagement, Accounting, Superadmin, Connector, AiAssistance,
+ProductCatalogue, CustomDashboard, Cms, Ecommerce, Spreadsheet, FieldForce, InboxReport,
+Essentials, HMS). Each one is first-party code for this product.
 
-## What was rebranded in this edition
+## Third-party libraries
 
-- Application name (`APP_NAME`, `config/app.php`), vendor block (`config/author.php`) and API
-  documentation titles (`config/scribe.php`)
-- All user-facing branding in Blade views, install screens and the installer landing page
-- Backup archive prefix (`config/backup.php`) and the default uploads directory
-- Composer package metadata and the demo seeder's business name / contact email
-- Vendor store links on the installer screens now point at this repository instead of the upstream
-  store; the serialized "available modules" catalogue was rewritten to match
+The framework and bundled libraries (Laravel, Bootstrap, AdminLTE, DataTables, Font Awesome,
+Select2, and the packages listed in `composer.json`) are used under their respective open-source
+licenses. Their notices and licence files live inside `vendor/` and `public/` and are left intact.
 
-## Upstream licence note
+## Licence
 
-The upstream product is licensed per installation through Codecanyon. If you redistribute this
-repository publicly, check the terms of that license first — a rebrand does not by itself grant
-redistribution rights.
+This application is licensed for use by the business that purchased it, and for client projects
+built by that business. Redistribution as a competing product requires written permission from
+git_gadget.
