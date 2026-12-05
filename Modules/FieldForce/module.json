@@ -1,0 +1,1 @@
+{"name":"FieldForce","alias":"fieldforce","description":"Sales reps and their customer visits","keywords":[],"priority":0,"providers":["Modules\\FieldForce\\Providers\\FieldForceServiceProvider","Modules\\FieldForce\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}

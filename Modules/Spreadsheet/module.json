@@ -1,0 +1,1 @@
+{"name":"Spreadsheet","alias":"spreadsheet","description":"Saved sheets you can edit in the browser","keywords":[],"priority":0,"providers":["Modules\\Spreadsheet\\Providers\\SpreadsheetServiceProvider","Modules\\Spreadsheet\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}

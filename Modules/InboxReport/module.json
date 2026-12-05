@@ -1,0 +1,1 @@
+{"name":"InboxReport","alias":"inboxreport","description":"Inbox of saved reports and notes","keywords":[],"priority":0,"providers":["Modules\\InboxReport\\Providers\\InboxReportServiceProvider","Modules\\InboxReport\\Providers\\RouteServiceProvider"],"aliases":{},"files":[],"requires":[]}
